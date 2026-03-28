@@ -1,0 +1,9 @@
+{
+  "name": "JARVIS Command Centre",
+  "short_name": "JARVIS",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0D1117",
+  "theme_color": "#0D1117",
+  "description": "AI Operations Dashboard"
+}
